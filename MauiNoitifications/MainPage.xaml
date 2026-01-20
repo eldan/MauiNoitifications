@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiNoitifications.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="10">
+            <Label
+                x:Name="lblMessage"
+                Margin="20"
+                HorizontalOptions="Center"
+                TextColor="Orange"
+                VerticalOptions="Center" />
+            <Button
+                Clicked="butNotification1_Clicked"
+                HorizontalOptions="Center"
+                Text="Show Notification 1"
+                VerticalOptions="Center" />
+            <Button
+                Clicked="butNotification2_Clicked"
+                HorizontalOptions="Center"
+                Text="Show Notification 2"
+                VerticalOptions="Center" />
+            <Button
+                Clicked="butNotification3_Clicked"
+                HorizontalOptions="Center"
+                Text="Show Notification 3"
+                VerticalOptions="Center" />
+            <Button
+                Clicked="butNotification4_Clicked"
+                HorizontalOptions="Center"
+                Text="Show Notification 4"
+                VerticalOptions="Center" />
+            <Button
+                Clicked="butNotification5_Clicked"
+                HorizontalOptions="Center"
+                Text="Show Notification 5"
+                VerticalOptions="Center" />
+            <Button
+                Clicked="butNotification6_Clicked"
+                HorizontalOptions="Center"
+                Text="Show Notification 6"
+                VerticalOptions="Center" />
+            <Button
+                Clicked="butNotification7_Clicked"
+                HorizontalOptions="Center"
+                Text="Show Notification 7"
+                VerticalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+
+</ContentPage>
